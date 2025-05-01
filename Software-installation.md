@@ -3,6 +3,8 @@ What is: https://snapcraft.io/about
 
 How to install: https://snapcraft.io/docs/installing-snap-on-raspbian
 
+<br />
+
 # VS Codium
 What is: https://vscodium.com
 
@@ -10,10 +12,14 @@ How to install (via APT): https://vscodium.com/#install-on-debian-ubuntu-deb-pac
 
 How to install (via Snap): https://snapcraft.io/install/codium/raspbian
 
+<br />
+
 # Twine
 What is: https://twinery.org
 
 How to install (via Snap): https://snapcraft.io/install/twinejs/raspbian
+
+<br />
 
 # Pimoroni Blinkt!
 What is: https://shop.pimoroni.com/products/blinkt
