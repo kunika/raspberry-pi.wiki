@@ -31,12 +31,12 @@ How to install:
    python3 -m venv --system-site-packages $HOME/.virtualenvs/pimoroni
    ```
 
-1. Install gpiodevice library.
+1. Install [gpiodevice](https://pypi.org/project/gpiodevice/) library.
    ```
    $HOME/.virtualenvs/pimoroni/bin/python -m pip install gpiodevice
    ```
 
-1. Make sure the [RPi.GPIO](https://pypi.org/project/RPi.GPIO/) package is not present to cause conflict with [rpi-lgpio](https://pypi.org/project/rpi-lgpio/)
+1. Make sure the [RPi.GPIO](https://pypi.org/project/RPi.GPIO/) package is not present to cause conflict with [rpi-lgpio](https://pypi.org/project/rpi-lgpio/) package.
    ```
    $HOME/.virtualenvs/pimoroni/bin/python -m pip uninstall RPi.GPIO
    ```
