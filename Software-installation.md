@@ -37,7 +37,7 @@ How to install:
 
 1. Clone the Repackage branch of the blinkt code repository in the desired directory e.g. Downloads.
    ```
-   cd ~/Downloads
+   cd $HOME/Downloads
    git clone -b repackage https://github.com/pimoroni/blinkt.git
    ```
 
