@@ -24,7 +24,7 @@ How to install (via Snap): https://snapcraft.io/install/twinejs/raspbian
 # Pimoroni Blinkt!
 What is: https://shop.pimoroni.com/products/blinkt
 
-How to install:
+**Installation**
 
 1. Create a Python virtual environment for Pimoroni projects, if it doesn't already exist.
    ```
@@ -53,7 +53,7 @@ How to install:
    ```
    By default, blinkt will be installed at: `$HOME/Pimoroni/blinkt`
 
-How to run example scripts:
+**Running example scripts**
 
 1. Activate the Pimoroni Python virtual environment
    ```
